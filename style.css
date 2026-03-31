@@ -9,6 +9,6 @@
 
 #container div{
     box-sizing: border-box;
-    background-color: lightblue;
+    background-color: rgb(173, 216, 230);
     column-gap: 0px;
 }

@@ -16,7 +16,7 @@ function createDiv(number){
 
     divList.forEach(item => {
         item.addEventListener("mouseenter", (e) => {
-            e.target.style.backgroundColor = "black";
+            e.target.style.backgroundColor = rgb();
         })
     })
 }
@@ -31,3 +31,7 @@ newGrid.addEventListener("click", () => {
     if(value <= 100 && value >= 1) createDiv(value);
     else {alert("Enter a number between 1 to 100")};
 });
+
+function rgb(){
+    return `rgb(${Math.floor(Math.random() * 256)}, ${Math.floor(Math.random() * 256)}, ${Math.floor(Math.random() * 256)})`;
+}
