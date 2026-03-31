@@ -28,5 +28,6 @@ newGrid.textContent = "New Grid";
 document.body.appendChild(newGrid);
 newGrid.addEventListener("click", () => {
     let value = prompt("Enter a number", 2);
-    createDiv(value);
+    if(value <= 100 && value >= 1) createDiv(value);
+    else {alert("Enter a number between 1 to 100")};
 });
